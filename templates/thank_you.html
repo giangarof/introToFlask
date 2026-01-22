@@ -1,0 +1,32 @@
+{% extends "navbar.html" %} {% block content %}
+
+<div class="bg-secondary-subtle p-5">
+  <h1>Thanks for signig up! {{email}}.</h1>
+
+  <p>Report</p>
+
+  <div>
+    <p>Password must contain:</p>
+    <ul>
+      <li>One Lowercase</li>
+      <li>One Uppercase</li>
+      <li>Must end with a Number</li>
+    </ul>
+    <p>Result:</p>
+
+    {% if password == 3 %}
+    <ul>
+      <li>{{password}}/3</li>
+      <li>You passed all 3 requirements</li>
+    </ul>
+    {% else %}
+    <ul>
+      <li>You only got {{password}}/3</li>
+      <li>You can do it better</li>
+    </ul>
+
+    {% endif %}
+  </div>
+</div>
+
+{% endblock %}

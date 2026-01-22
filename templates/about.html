@@ -1,0 +1,15 @@
+{% extends "navbar.html" %} {% block content %}
+
+<div class="bg-secondary-subtle p-5">
+  <h1>About page</h1>
+
+  <p>A website, developed using Flask and Bootstrap.</p>
+
+  {% if name %}
+  <div>Welcome: {{name}}</div>
+  {%else %}
+  <div>
+    <p>Provide a name in the url: about/your_name</p>
+  </div>
+  {% endif %} {% endblock %}
+</div>

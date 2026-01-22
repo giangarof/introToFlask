@@ -1,0 +1,21 @@
+{% extends "navbar.html" %} {% block content %}
+
+<div class="bg-secondary-subtle p-5">
+  <h1>Signup form</h1>
+
+  <div>
+    <form action="{{ url_for('thank_you') }}">
+      <div class="mb-3">
+        <label for="email">Email</label>
+        <input type="text" name="email" />
+      </div>
+      <div class="mb-3">
+        <label for="password">Password</label>
+        <input type="password" name="password" />
+      </div>
+
+      <button class="btn btn-primary">Submit</button>
+    </form>
+  </div>
+</div>
+{% endblock %}

@@ -1,0 +1,12 @@
+{% extends "navbar.html" %} {% block content %}
+
+<div class="alert alert-danger m-4" role="alert">
+  <h1 class="alert-heading">Page not found! 404 Error</h1>
+  <hr />
+  <div class="d-inline-flex gap-1">
+    <p>Go back to</p>
+    <a class="" href="{{url_for('home')}}">Home</a>
+  </div>
+</div>
+
+{% endblock %}
